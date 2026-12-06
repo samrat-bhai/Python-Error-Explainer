@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated datasets, teacher answers, predictions, and evaluation outputs.
+/data/*.jsonl
+/data/*.zip
+
+# Base models, merged weights, and LoRA checkpoints are too large for normal Git.
+/models/
+
+# Local smoke-test program.
+/my_test.py
