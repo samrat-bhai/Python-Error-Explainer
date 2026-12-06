@@ -1,5 +1,4 @@
-# Error Explainer
-
+# Python-Error Explainer
 Error Explainer is a small end-to-end prototype for teaching a language model to explain common Python errors and suggest corrected code. Version 1 generates synthetic buggy programs, records their real tracebacks, filters teacher answers, fine-tunes a small student model, evaluates it, and offers a local command-line interface.
 
 **Status:** Version 1 prototype / release candidate. The training and inference loop works, but this is not a production safety tool. See [Limitations](#limitations-and-safety) before running code or using generated fixes.
